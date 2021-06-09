@@ -1,1 +1,2 @@
-Welcome to the FunctionalRequest wiki!
+Todo:
+1. using `@propertyWrapper` to access `Requestable`'s underlaying state:
