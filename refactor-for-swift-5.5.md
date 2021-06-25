@@ -15,7 +15,7 @@ let serverTrustManager: ServerTrustManager?
 #### Config Request
 ```swift
 // Request
-@Modify.Request(\.base, module: String = #fileID)
+@Modify.Request(\.base)
 var base = "httpbin.com"
 
 @Modify.Request(\.encoding)
