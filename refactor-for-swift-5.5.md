@@ -47,7 +47,7 @@ let dataUpload = POST<T, U>("httpbin.com")
 ```
 
 
-#### Modify & Make req 
+#### Modify & Make Req 
 ```swift
 dataReq
     .redirect(using: redirector)
@@ -57,6 +57,6 @@ dataReq
 dataUpload
     .redirect(using: redirector)
     .mock(using: "mock.com")
-    .req()
+    .upload()
 ```
 
