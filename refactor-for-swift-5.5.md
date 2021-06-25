@@ -60,3 +60,12 @@ dataUpload
     .upload()
 ```
 
+
+#### `@Task`
+```swift
+@Task(API.dataReq)
+let dataReq
+
+$dataReq.isAutoCancel = false
+$dataReq.cancel()
+```
