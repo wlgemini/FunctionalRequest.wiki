@@ -10,7 +10,7 @@ let delegate: SessionDelegate
 @Modify.Session(\.serverTrustManager)
 let serverTrustManager: ServerTrustManager?
 
-@Modify.Session(\.self)
+@Modify.Session(\.session)
 let session: Session
 
 $session.finalize() // auto finalize
