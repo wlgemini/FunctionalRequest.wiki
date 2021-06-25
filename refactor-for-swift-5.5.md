@@ -1,8 +1,19 @@
 #### Session create:
 create only once, before Request start
 ```swift
-@Modify.Session
-let session: Session?
+@Modify.Session(\.configuration)
+let configuration: URLSessionConfiguration
+
+@Modify.Session(\.delegate)
+let delegate: SessionDelegate
+
+@Modify.Session(\.serverTrustManager)
+let serverTrustManager: ServerTrustManager?
+
+@Modify.Session(\.self)
+let session: Session
+
+$session.finalize() // auto finalize
 ```
 
 
