@@ -40,12 +40,23 @@ var encoding = URLEncoding.default
 ```
 
 
-#### Call as Function
+#### Define Req
 ```swift
 let dataReq = GET<T, U>("httpbin.com")
-dataReq.req()
-
 let dataUpload = POST<T, U>("httpbin.com")
-dataUpload.upload()
+```
+
+
+#### Modify & Make req 
+```swift
+dataReq
+    .redirect(using: redirector)
+    .mock(using: "mock.com")
+    .req()
+
+dataUpload
+    .redirect(using: redirector)
+    .mock(using: "mock.com")
+    .req()
 ```
 
