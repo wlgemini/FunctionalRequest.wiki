@@ -9,31 +9,46 @@ let delegate: SessionDelegate
 
 @Modify.Session(\.serverTrustManager)
 let serverTrustManager: ServerTrustManager?
-
-@Modify.Session(\.session)
-let session: Session
-
-$session.finalize() // auto finalize
 ```
 
 
 #### Config Request
 ```swift
+// Request
+@Modify.Request(\.base, module: String = #fileID)
+var base = "httpbin.com"
+
 @Modify.Request(\.encoding)
 var encoding = URLEncoding.default
 
+
+// DataRequest
+@Modify.DataRequest(\.base)
+var base = "httpin.com"
 
 @Modify.DataRequest(\.encoding)
 var encoding = URLEncoding.default
 
 
+// DataStreamRequest
+@Modify.DataStreamRequest(\.base)
+var base = "httpin.com"
+
 @Modify.DataStreamRequest(\.encoding)
 var encoding = URLEncoding.default
 
 
+// DownloadRequest
+@Modify.DownloadRequest(\.base)
+var base = "httpin.com"
+
 @Modify.DownloadRequest(\.encoding)
 var encoding = URLEncoding.default
 
+
+// UploadRequest
+@Modify.UploadRequest(\.base)
+var base = "httpbin.com"
 
 @Modify.UploadRequest(\.encoding)
 var encoding = URLEncoding.default
