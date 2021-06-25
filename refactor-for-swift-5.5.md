@@ -55,6 +55,13 @@ var encoding = URLEncoding.default
 ```
 
 
+#### Config Response
+```swift
+@Modify.DataResponse(\.queue)
+let queue = .main
+```
+
+
 #### Define Req
 ```swift
 let dataReq = GET<T, U>("httpbin.com")
