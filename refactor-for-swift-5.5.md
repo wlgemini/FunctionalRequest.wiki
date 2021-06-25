@@ -1,2 +1,4 @@
-@FR(\.sesstion)
+```swift
+@FR(\.session)
 let session = Session.defalut
+```
