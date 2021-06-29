@@ -1,6 +1,7 @@
 #### Session create:
 create only once, before Request start
 ```swift
+// 只有在req开始之前，修改才生效。req之后再就改不了，但可以访问。
 @Modify.Session(\.configuration)
 let configuration: URLSessionConfiguration
 
