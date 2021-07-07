@@ -1,3 +1,6 @@
+#### Module
+all modification will take effect within there module
+
 #### Session create:
 create only once, before Request start
 ```swift
